@@ -1,6 +1,16 @@
 {
-  "generated_at": "2026-11-12T00:00:00",
+  "generated_at": "2026-12-10T00:00:00",
   "briefings": [
+    {
+      "number": "127",
+      "date": "2026-12-10",
+      "display_date": "10 December 2026",
+      "dow": "Thursday",
+      "title": "Briefing 127 \u00b7 10 December 2026",
+      "thread": "Rules built for reach, systems tested by drift",
+      "cycle": 5,
+      "url": "briefings/2026-12-10.html"
+    },
     {
       "number": "126",
       "date": "2026-11-12",
@@ -1379,7 +1389,7 @@
       "meta_name": "Coupling Failure",
       "brief": "The verification regime is structurally blind to a class of failures that only the execution regime surfaces.",
       "source_briefing": 20,
-      "citation_count": 38,
+      "citation_count": 39,
       "status": "active",
       "url": "concepts/verification-mode-asymmetry.html"
     },
@@ -1588,7 +1598,7 @@
       "meta_name": "Commons Enclosure",
       "brief": "When a shared resource governed by collective norms is converted into a controlled access point with a fee structure and a gatekeeper.",
       "source_briefing": 3,
-      "citation_count": 119,
+      "citation_count": 120,
       "status": "active",
       "url": "concepts/commons-enclosure.html"
     },
