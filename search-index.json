@@ -1,6 +1,16 @@
 {
-  "generated_at": "2026-12-10T00:00:00",
+  "generated_at": "2026-12-11T00:00:00",
   "briefings": [
+    {
+      "number": "128",
+      "date": "2026-12-11",
+      "display_date": "11 December 2026",
+      "dow": "Friday",
+      "title": "Briefing 128 \u00b7 11 December 2026",
+      "thread": "Pacing controls meet sudden repricing",
+      "cycle": 5,
+      "url": "briefings/2026-12-11.html"
+    },
     {
       "number": "127",
       "date": "2026-12-10",
@@ -1598,7 +1608,7 @@
       "meta_name": "Commons Enclosure",
       "brief": "When a shared resource governed by collective norms is converted into a controlled access point with a fee structure and a gatekeeper.",
       "source_briefing": 3,
-      "citation_count": 120,
+      "citation_count": 121,
       "status": "active",
       "url": "concepts/commons-enclosure.html"
     },
