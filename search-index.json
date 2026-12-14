@@ -1,6 +1,16 @@
 {
-  "generated_at": "2026-12-11T00:00:00",
+  "generated_at": "2026-12-14T00:00:00",
   "briefings": [
+    {
+      "number": "129",
+      "date": "2026-12-14",
+      "display_date": "14 December 2026",
+      "dow": "Monday",
+      "title": "Briefing 129 \u00b7 14 December 2026",
+      "thread": "Iran says it hit a base in Kuwait, and oil barely moves",
+      "cycle": 5,
+      "url": "briefings/2026-12-14.html"
+    },
     {
       "number": "128",
       "date": "2026-12-11",
@@ -1608,7 +1618,7 @@
       "meta_name": "Commons Enclosure",
       "brief": "When a shared resource governed by collective norms is converted into a controlled access point with a fee structure and a gatekeeper.",
       "source_briefing": 3,
-      "citation_count": 121,
+      "citation_count": 122,
       "status": "active",
       "url": "concepts/commons-enclosure.html"
     },
